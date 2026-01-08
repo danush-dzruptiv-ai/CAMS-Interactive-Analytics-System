@@ -1,0 +1,17 @@
+# Core dependencies for CAMS B30 AI Interactive Analytics System
+
+# PDF processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+
+# Excel export (optional)
+pandas==2.1.4
+openpyxl==3.1.2
+
+# Data validation and type checking
+pydantic==2.5.2
+typing-extensions==4.8.0
+
+# Logging and utilities
+python-dateutil==2.8.2
+regex==2023.10.3
